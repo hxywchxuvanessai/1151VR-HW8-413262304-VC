@@ -136,3 +136,10 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+.DS_Store
+/.vscode/
+/Assets/Audio/18. Eleki Gunsou.mp3
+/Assets/Audio/18. Eleki Gunsou.mp3.meta
+/Assets/Audio/floraphonic-you-win-sequence-2-183949.mp3
+/Assets/Audio/floraphonic-you-win-sequence-2-183949.mp3.meta
